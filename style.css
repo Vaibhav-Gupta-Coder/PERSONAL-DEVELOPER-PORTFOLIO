@@ -1,0 +1,229 @@
+/* Smooth anchor scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smoothly blended dark cosmic background */
+body {
+  background: radial-gradient(circle at 12% 18%, #1e1b4b 0%, #0f172a 48%, #070b14 100%);
+  background-attachment: fixed;
+  color: #e2e8f0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+:root {
+  --accent-cyan: #38bdf8;
+  --accent-purple: #a855f7;
+  --accent-pink: #ec4899;
+  --card-bg: rgba(30, 41, 59, 0.52);
+  --card-border: rgba(148, 163, 184, 0.18);
+}
+
+.text-light-muted {
+  color: #94a3b8;
+}
+
+.text-accent {
+  color: var(--accent-cyan);
+}
+
+.text-purple {
+  color: var(--accent-purple);
+}
+
+/* Smooth Gradient Text */
+.text-gradient {
+  background: linear-gradient(90deg, #38bdf8, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Frosted HUD Navbar */
+.hud-nav {
+  background: rgba(9, 13, 24, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--card-border);
+}
+
+/* Pure CSS Mobile Hamburger Menu Toggle (Zero JS) */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+#nav-toggle:checked~.navbar-collapse {
+  display: block;
+}
+
+/* Glassmorphism Cards */
+.player-card,
+.quest-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quest-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(168, 85, 247, 0.55);
+  box-shadow: 0 14px 32px rgba(168, 85, 247, 0.22);
+}
+
+/* Hero Visual & Pulsing Avatar Ring */
+.hero-visual {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid var(--card-border);
+}
+
+.avatar-ring {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.1);
+  border: 2px solid var(--accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulseGlow 3s infinite alternate;
+}
+
+@keyframes pulseGlow {
+  from {
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
+  }
+
+  to {
+    box-shadow: 0 0 28px rgba(168, 85, 247, 0.65);
+  }
+}
+
+.terminal-box {
+  background: #090d16;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  font-family: 'Consolas', 'Courier New', monospace;
+}
+
+/* XP Bars */
+.xp-track {
+  height: 10px;
+  background-color: rgba(15, 23, 42, 0.85);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.xp-fill {
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  border-radius: 999px;
+}
+
+.xp-fill-alt {
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  border-radius: 999px;
+}
+
+/* Badges */
+.level-badge {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.18), rgba(168, 85, 247, 0.18));
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+}
+
+.bg-purple {
+  background-color: rgba(168, 85, 247, 0.25);
+  color: #d8b4fe;
+}
+
+.bg-cyan {
+  background-color: rgba(56, 189, 248, 0.25);
+  color: #7dd3fc;
+}
+
+.rarity-rare {
+  background-color: rgba(56, 189, 248, 0.2);
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+}
+
+.rarity-epic {
+  background-color: rgba(168, 85, 247, 0.2);
+  color: #c084fc;
+  border: 1px solid #c084fc;
+}
+
+.rarity-legendary {
+  background-color: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+  border: 1px solid #fbbf24;
+}
+
+/* Education Table Styling */
+.custom-table {
+  --bs-table-bg: transparent;
+  --bs-table-border-color: rgba(148, 163, 184, 0.15);
+}
+
+/* Tool Inventory Tiles */
+.tool-badge {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid var(--card-border);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tool-badge:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-cyan);
+}
+
+/* Glowing Buttons */
+.btn-glow {
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-glow:hover {
+  color: #ffffff;
+  opacity: 0.92;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(168, 85, 247, 0.45);
+}
+
+/* Links & Social Icons */
+.quest-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s ease;
+}
+
+.quest-link:hover {
+  color: var(--accent-cyan);
+}
+
+.social-icon {
+  color: #cbd5e1;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.social-icon:hover {
+  color: var(--accent-cyan);
+  transform: translateY(-3px);
+}
+
+/* Form Inputs */
+.custom-input {
+  background-color: rgba(15, 23, 42, 0.75);
+  border: 1px solid var(--card-border);
+  color: #f8fafc;
+}
+
+.custom-input:focus {
+  background-color: rgba(15, 23, 42, 0.95);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.25);
+  color: #ffffff;
+}
